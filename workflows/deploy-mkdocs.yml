@@ -23,5 +23,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install mkdocs mkdocs-material
 
+      - name: Build and disable Jekyll
+        run: |
+          mkdocs build
+          touch site/.nojekyll
+
       - name: Deploy
         run: mkdocs gh-deploy --force

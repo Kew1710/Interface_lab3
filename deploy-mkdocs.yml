@@ -30,7 +30,11 @@ jobs:
       - name: Build MkDocs site
         run: mkdocs build --strict
 
-      # 5) Деплоим содержимое site/ в ветку gh-pages
+      # 5) Отключаем Jekyll для GitHub Pages
+      - name: Disable Jekyll
+        run: touch site/.nojekyll
+
+      # 6) Деплоим содержимое site/ в ветку gh-pages
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
