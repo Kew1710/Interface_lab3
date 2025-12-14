@@ -1,5 +1,5 @@
 site_name: "Средства Web-программирования"
-site_url: https://Kew1710.github.io/ITMO_ICT_WebDevelopment_tools_2024-2025/
+site_url: https://kew1710.github.io/Interface_lab3/
 theme:
   name: material
   custom_dir: overrides
